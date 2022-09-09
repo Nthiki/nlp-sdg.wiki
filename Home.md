@@ -13,6 +13,7 @@ There is no need to worry about the **hotfix** and **release** branches, this wi
 ## Branch naming conventions
 
 When creating a new branch please name it in the following manner: 
+
 `<team_name>/feature_description`, e.g. team-a/build-text-corpus
 
 
