@@ -41,8 +41,10 @@
 <div align="center">
 <img width=30% alt="image" src="https://user-images.githubusercontent.com/75297833/189345115-effe7ee3-cc38-4178-b73c-2d43d92d6eb6.png">
 </div>
-<br>
+</br>
+
 8. With all your dependencies installed and the training dataset in the correct folder, you can now build the docker container to house your kedro project.
+
     ```
     kedro docker build
     ```
