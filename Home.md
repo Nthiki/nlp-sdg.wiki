@@ -1,0 +1,50 @@
+# Running the project for the first time
+
+## Pre-requisites
+
+1. Install [VSCode](https://code.visualstudio.com/download) and get it running on your machine
+2. Install [Docker](https://docs.docker.com/get-docker/) on your machine
+
+
+## Getting started
+
+1. Clone the repo and open it in VSCode.
+
+2. Open the terminal in VSCode and make sure that you are in the folder: `nlp-sdg`
+
+3. Create a new python environment to host the project.
+
+```
+conda create -n nlp-sdg python==3.8.8
+```
+4. Activate your conda environment
+```
+conda activate nlp-sdg
+```
+
+5. Since this is a kedro project, the first thing you will need to do is install kedro in your environment.
+
+```
+pip install kedro
+```
+The first time you do this, you may get some error messages about missing packages. This is expected, do not worry about them, the next step will install them.
+
+6. Now that you have installed kedro, you must install all the project dependencies.
+
+```
+pip install -r src/requirements.txt
+```
+
+7. With all your dependencies installed, you can now build the docker container to house your kedro project.
+```
+kedro docker build
+```
+Here is some additional info regarding [kedro-docker](https://github.com/kedro-org/kedro-plugins/tree/main/kedro-docker)
+
+8. Now use the below command to run the dummy pipeline: 
+
+```
+kedro docker run
+```
+
+
