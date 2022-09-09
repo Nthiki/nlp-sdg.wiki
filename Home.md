@@ -19,4 +19,8 @@ When creating a new branch please name it in the following manner:
 ## Pull Requests
 To have your code reviewed you will need to submit a pull request. After submitting a pull request, it will be reviewed, it will be sent back for changes if required and only when we are happy with those changes will it be merged into development.
 
+When creating a new pull request (sometimes just called PR) give it the **same name as your branch**:
+* **branch-name**: team-a/build-text-corpus
+* **PR name**: team-a/build-text-corpus
+
 
