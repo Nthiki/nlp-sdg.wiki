@@ -15,7 +15,7 @@
 3. Create a new python environment to host the project.
 
 ```
-conda create -n nlp-sdg python==3.8.8
+conda create -n nlp-sdg python==3.8.8 -y
 ```
 4. Activate your conda environment
 ```
@@ -46,5 +46,9 @@ Here is some additional info regarding [kedro-docker](https://github.com/kedro-o
 ```
 kedro docker run
 ```
+
+9. The pipeline will start running and you should see some logs on your terminal, here is some sample output:
+<img width=60% alt="image" src="https://user-images.githubusercontent.com/75297833/189321291-abb8f7ec-e727-41e8-b626-7cc51a047f02.png">
+
 
 
