@@ -38,9 +38,10 @@
 
 
 7. We are now ready to build and run the pipeline. Before doing that, make sure that you have the kaggle `train.csv` dataset under the `data/01_raw/` folder:
-
-<img width=50% alt="image" src="https://user-images.githubusercontent.com/75297833/189345115-effe7ee3-cc38-4178-b73c-2d43d92d6eb6.png">
-
+<div align="center">
+<img width=30% alt="image" src="https://user-images.githubusercontent.com/75297833/189345115-effe7ee3-cc38-4178-b73c-2d43d92d6eb6.png">
+</div>
+<br>
 8. With all your dependencies installed and the training dataset in the correct folder, you can now build the docker container to house your kedro project.
     ```
     kedro docker build
@@ -54,7 +55,10 @@
     ```
 
 10. The pipeline will start running and you should see some logs on your terminal, here is some sample output:
-<img width=60% alt="image" src="https://user-images.githubusercontent.com/75297833/189321291-abb8f7ec-e727-41e8-b626-7cc51a047f02.png">
+
+<div align="center">
+<img width=40% alt="image" src="https://user-images.githubusercontent.com/75297833/189321291-abb8f7ec-e727-41e8-b626-7cc51a047f02.png">
+</div>
 
 
 
