@@ -41,13 +41,18 @@
     ```
 *Here is some additional info regarding [kedro-docker](https://github.com/kedro-org/kedro-plugins/tree/main/kedro-docker)*
 
-8. Now use the below command to run the dummy pipeline: 
+8. We are now ready to run the pipeline. Before doing that, make sure that you the kaggle train.csv dataset under the `data/01_raw/` folder:
+
+<img width=80% alt="image" src="https://user-images.githubusercontent.com/75297833/189345115-effe7ee3-cc38-4178-b73c-2d43d92d6eb6.png">
+
+
+9. Now use the below command to run the dummy pipeline: 
 
     ```
     kedro docker run
     ```
 
-9. The pipeline will start running and you should see some logs on your terminal, here is some sample output:
+10. The pipeline will start running and you should see some logs on your terminal, here is some sample output:
 <img width=60% alt="image" src="https://user-images.githubusercontent.com/75297833/189321291-abb8f7ec-e727-41e8-b626-7cc51a047f02.png">
 
 
