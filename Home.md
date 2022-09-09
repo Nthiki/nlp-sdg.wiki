@@ -43,7 +43,7 @@
 
 8. We are now ready to run the pipeline. Before doing that, make sure that you the kaggle train.csv dataset under the `data/01_raw/` folder:
 
-<img width=80% alt="image" src="https://user-images.githubusercontent.com/75297833/189345115-effe7ee3-cc38-4178-b73c-2d43d92d6eb6.png">
+<img width=70% alt="image" src="https://user-images.githubusercontent.com/75297833/189345115-effe7ee3-cc38-4178-b73c-2d43d92d6eb6.png">
 
 
 9. Now use the below command to run the dummy pipeline: 
