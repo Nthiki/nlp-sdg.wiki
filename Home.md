@@ -1,4 +1,4 @@
-# Branching workflow
+# Workflow
 
 ![GitHub Strategy - Frame 2](https://user-images.githubusercontent.com/75297833/189284355-6ce49d74-2567-44c9-a8b4-71474ec54695.jpg)
 
@@ -15,5 +15,8 @@ There is no need to worry about the **hotfix** and **release** branches, this wi
 When creating a new branch please name it in the following manner: 
 
 `<team_name>/feature_description`, e.g. team-a/build-text-corpus
+
+## Pull Requests
+To have your code reviewed you will need to submit a pull request. After submitting a pull request, it will be reviewed, it will be sent back for changes if required and only when we are happy with those changes will it be merged into development.
 
 
