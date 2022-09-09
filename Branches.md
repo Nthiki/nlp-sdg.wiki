@@ -1,4 +1,4 @@
-# Workflow
+## Branch Workflow
 
 ![GitHub Strategy - Frame 2](https://user-images.githubusercontent.com/75297833/189284355-6ce49d74-2567-44c9-a8b4-71474ec54695.jpg)
 
